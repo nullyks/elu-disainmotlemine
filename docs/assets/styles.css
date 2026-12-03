@@ -410,6 +410,14 @@ p {
   font-size: .95rem;
 }
 
+.group-figure video {
+  display: block;
+  width: 100%;
+  max-height: 16rem;
+  border-radius: .75rem;
+  background: #17151d;
+}
+
 .photo-dialog {
   max-width: min(94vw, 72rem);
   max-height: 92vh;
